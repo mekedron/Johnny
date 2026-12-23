@@ -956,15 +956,6 @@ body.nav-open .hud-burger span:nth-child(3) { transform: translateY(-5.5px) rota
 /* ============================================================
    SUPPORT / TIP JAR  (warm amber — set apart from acid signal)
    ============================================================ */
-.btn-coffee { border-color: rgba(245,165,36,0.42); color: var(--amber); white-space: nowrap; }
-.btn-coffee:hover { border-color: var(--amber); background: rgba(245,165,36,0.08); color: var(--amber); }
-.btn-coffee.solid {
-  background: var(--amber);
-  color: #160f04;
-  border-color: var(--amber);
-  box-shadow: 0 0 0 1px var(--amber), 0 0 30px -6px rgba(245,165,36,0.65);
-}
-.btn-coffee.solid:hover { background: #ffbb40; border-color: #ffbb40; color: #160f04; }
 .btn.icon-only { padding: 12px; gap: 0; }
 .btn.icon-only .ic { width: 18px; height: 18px; }
 
@@ -1030,9 +1021,6 @@ body.nav-open .hud-burger span:nth-child(3) { transform: translateY(-5.5px) rota
 }
 .tip-row:first-child { border-top: 1px dashed var(--line); }
 .tip-row .amber { color: var(--amber); white-space: nowrap; }
-.tip-btn { width: 100%; justify-content: center; margin-top: 2px; }
-.tip-handle { font-family: var(--mono); font-size: 11.5px; color: var(--fg-mut); text-align: center; letter-spacing: 0.03em; }
-.tip-handle b { color: var(--amber); }
 
 @media (max-width: 860px) { .tip-grid { grid-template-columns: 1fr; } }
 
